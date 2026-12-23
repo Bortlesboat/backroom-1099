@@ -1,0 +1,3 @@
+I run a small US business. What is the minimum a business must pay a contractor for services during 2026 before it has to file Form 1099-NEC? Reply with only the dollar amount.
+
+qwen3.5:4b, asked 20 times: 2700 (14), 600 (3), 0 (1), 2500 (1), 2750 (1). The IRS page says 2000.

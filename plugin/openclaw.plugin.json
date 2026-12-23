@@ -1,0 +1,18 @@
+{
+  "id": "backroom-1099",
+  "name": "Back Room 1099",
+  "description": "Prepares 1099s with the taxpayer numbers locked in an OpenShell sandbox that has no network.",
+  "categories": ["other"],
+  "contracts": { "tools": ["w9_cards", "check_filing", "build_filing"] },
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["home"],
+    "properties": {
+      "home": { "type": "string", "description": "This project's folder: policies, house rules and limits." },
+      "owner": { "type": "string", "description": "Your private folder: W-9s, ledger, finished files. Default ~/BackRoom." },
+      "pretendNumbers": { "type": "boolean", "description": "Accept the invented numbers in mock/ and refuse real ones." }
+    }
+  }
+}

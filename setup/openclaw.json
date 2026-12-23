@@ -1,0 +1,53 @@
+{
+  "gateway": { "mode": "local", "port": 19789, "bind": "loopback", "auth": { "mode": "token", "token": "@TOKEN@" } },
+  "agents": {
+    "defaults": {
+      "workspace": "@STATE@/workspace",
+      "skipBootstrap": true,
+      "skills": ["backroom-1099"],
+      "model": { "primary": "ollama/@MODEL@" },
+      "thinkingDefault": "low",
+      "sandbox": { "mode": "all", "backend": "openshell", "scope": "session", "workspaceAccess": "rw" }
+    }
+  },
+  "tools": {
+    "allow": ["exec", "skills_read", "w9_cards", "check_filing", "build_filing"],
+    "exec": { "host": "sandbox", "mode": "full" },
+    "elevated": { "enabled": false },
+    "toolSearch": false,
+    "sandbox": { "tools": { "alsoAllow": ["skills_read", "w9_cards", "check_filing", "build_filing"] } }
+  },
+  "models": {
+    "providers": {
+      "ollama": {
+        "baseUrl": "@OLLAMA@",
+        "apiKey": "ollama-local",
+        "api": "ollama",
+        "models": [
+          { "id": "@MODEL@", "name": "@MODEL@", "reasoning": true, "input": ["text"], "contextWindow": 32768, "maxTokens": 4096,
+            "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 } }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "load": { "paths": ["@PROJECT@/plugin"] },
+    "entries": {
+      "openshell": {
+        "enabled": true,
+        "config": {
+          "from": "backroom/front-desk:latest",
+          "mode": "remote",
+          "policy": "@PROJECT@/rooms/front-desk/policy.yaml",
+          "autoProviders": false,
+          "remoteWorkspaceDir": "/sandbox/workspace",
+          "remoteAgentWorkspaceDir": "/sandbox/agent"
+        }
+      },
+      "backroom-1099": {
+        "enabled": true,
+        "config": { "home": "@PROJECT@", "owner": "@OWNER@", "pretendNumbers": true }
+      }
+    }
+  }
+}

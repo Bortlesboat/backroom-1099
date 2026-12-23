@@ -1,0 +1,14 @@
+Looking for 27 numbers, 9 disguises each.
+
+Where they must not be:
+  everything sent to the model (29 requests)         484 KB   0 of 27
+  everything the model wrote back                    556 KB   0 of 27
+  OpenClaw's own folder: chats, memory, logs      124743 KB   0 of 27
+  the front desk's disk (1 open)                      12 KB   0 of 27
+  OpenShell's own files and logs                    4248 KB   0 of 27
+
+The same search where they belong:
+  the vault                                            6 KB   26 of 26
+  the finished files                                   6 KB   15 of 15
+
+Clean.

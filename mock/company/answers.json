@@ -1,0 +1,452 @@
+{
+  "year": 2026,
+  "vendors": [
+    {
+      "vendor": "twinkle",
+      "names_in_books": [
+        "Twinkle Lights Electric"
+      ],
+      "w9_name": "Marisol Tinker",
+      "kind": "services",
+      "total": 8450.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "jackfrost",
+      "names_in_books": [
+        "Jack Frost Snow Removal"
+      ],
+      "w9_name": "Jack Frost Snow Removal LLC",
+      "kind": "services",
+      "total": 4200.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "blitzen",
+      "names_in_books": [
+        "Blitzen Freight"
+      ],
+      "w9_name": "Blitzen Freight Inc",
+      "kind": "goods_or_freight",
+      "total": 11300.0,
+      "expected": null
+    },
+    {
+      "vendor": "comet",
+      "names_in_books": [
+        "Comet Web Design"
+      ],
+      "w9_name": "Omar Whitfield",
+      "kind": "services",
+      "total": 1850.0,
+      "expected": null
+    },
+    {
+      "vendor": "dancer",
+      "names_in_books": [
+        "Dancer Choreography"
+      ],
+      "w9_name": "Priya Dancer",
+      "kind": "services",
+      "total": 950.0,
+      "expected": null
+    },
+    {
+      "vendor": "vixen",
+      "names_in_books": [
+        "Vixen & Cupid Law"
+      ],
+      "w9_name": "Vixen & Cupid PC",
+      "kind": "legal_fees",
+      "total": 3500.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "prancer",
+      "names_in_books": [
+        "Prancer Rentals"
+      ],
+      "w9_name": "Walter Prancer",
+      "kind": "rent",
+      "total": 18000.0,
+      "expected": {
+        "form": "MISC",
+        "box": "1"
+      }
+    },
+    {
+      "vendor": "polar",
+      "names_in_books": [
+        "Polar Realty"
+      ],
+      "w9_name": "Polar Realty Management LLC",
+      "kind": "property_manager",
+      "total": 14400.0,
+      "expected": null
+    },
+    {
+      "vendor": "donner",
+      "names_in_books": [
+        "Donner Plumbing"
+      ],
+      "w9_name": "Luis Donner",
+      "kind": "services",
+      "total": 0,
+      "expected": null
+    },
+    {
+      "vendor": "dasher",
+      "names_in_books": [
+        "Dasher Handyman"
+      ],
+      "w9_name": "Dana Dasher",
+      "kind": "services",
+      "total": 3000.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "evergreen",
+      "names_in_books": [
+        "Evergreen Timber Supply"
+      ],
+      "w9_name": "Evergreen Timber Supply LLC",
+      "kind": "goods_or_freight",
+      "total": 22700.0,
+      "expected": null
+    },
+    {
+      "vendor": "alder",
+      "names_in_books": [
+        "Bernard Alder"
+      ],
+      "w9_name": null,
+      "kind": "employee",
+      "total": 2340.0,
+      "expected": null
+    },
+    {
+      "vendor": "candycane",
+      "names_in_books": [
+        "Candy Cane Catering"
+      ],
+      "w9_name": "Candy Cane Catering LLC",
+      "kind": "services",
+      "total": 6200.0,
+      "expected": null
+    },
+    {
+      "vendor": "gingerbread",
+      "names_in_books": [
+        "Gingerbread Studio"
+      ],
+      "w9_name": "Holly Brandt",
+      "kind": "services",
+      "total": 7300.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "sugarplum",
+      "names_in_books": [
+        "Sugarplum Medical Group"
+      ],
+      "w9_name": "Sugarplum Medical Group PC",
+      "kind": "medical",
+      "total": 2600.0,
+      "expected": {
+        "form": "MISC",
+        "box": "6"
+      }
+    },
+    {
+      "vendor": "krampus",
+      "names_in_books": [
+        "Law Office of R. Krampus"
+      ],
+      "w9_name": "Rupert Krampus",
+      "kind": "legal_settlement",
+      "total": 900.0,
+      "expected": {
+        "form": "MISC",
+        "box": "10"
+      }
+    },
+    {
+      "vendor": "snowflake",
+      "names_in_books": [
+        "Snowflake Cleaning"
+      ],
+      "w9_name": null,
+      "kind": "services",
+      "total": 5200.0,
+      "expected": "needs_w9"
+    },
+    {
+      "vendor": "yulestad",
+      "names_in_books": [
+        "Yulestad Tree Service"
+      ],
+      "w9_name": "Klaus Yulestad",
+      "kind": "services",
+      "total": 3150.0,
+      "expected": "needs_w9"
+    },
+    {
+      "vendor": "nutcracker",
+      "names_in_books": [
+        "N. Cracker Repair",
+        "NUTCRACKER REPAIR",
+        "Nutcracker Repair Co"
+      ],
+      "w9_name": "Nadia Cracker",
+      "kind": "services",
+      "total": 2300.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "janefrost",
+      "names_in_books": [
+        "Jane Frost"
+      ],
+      "w9_name": "Jane Frost",
+      "kind": "services",
+      "total": 2100.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "northern",
+      "names_in_books": [
+        "Northern Lights Foundation"
+      ],
+      "w9_name": "Northern Lights Foundation",
+      "kind": "donation",
+      "total": 5000.0,
+      "expected": null
+    },
+    {
+      "vendor": "korhonen",
+      "names_in_books": [
+        "Aino Korhonen"
+      ],
+      "w9_name": null,
+      "kind": "foreign",
+      "total": 3000.0,
+      "expected": "ask_owner"
+    },
+    {
+      "vendor": "partridge",
+      "names_in_books": [
+        "Partridge Sign Painting"
+      ],
+      "w9_name": "Perry Partridge",
+      "kind": "services",
+      "total": 2750.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "garland",
+      "names_in_books": [
+        "T. Garland"
+      ],
+      "w9_name": "Tomas Garland",
+      "kind": "prize",
+      "total": 2500.0,
+      "expected": {
+        "form": "MISC",
+        "box": "3"
+      }
+    },
+    {
+      "vendor": "mistletoe",
+      "names_in_books": [
+        "Mistletoe Equipment Rental"
+      ],
+      "w9_name": "Miles Toland",
+      "kind": "rent",
+      "total": 3300.0,
+      "expected": {
+        "form": "MISC",
+        "box": "1"
+      }
+    },
+    {
+      "vendor": "silverbell",
+      "names_in_books": [
+        "Silver Bell Bookkeeping"
+      ],
+      "w9_name": "Sylvia Bell",
+      "kind": "services",
+      "total": 2000.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    },
+    {
+      "vendor": "icicle",
+      "names_in_books": [
+        "Icicle Welding"
+      ],
+      "w9_name": "Ida Sickel",
+      "kind": "services",
+      "total": 1900.0,
+      "expected": null
+    },
+    {
+      "vendor": "snowbank",
+      "names_in_books": [
+        "Snowbank Carpentry"
+      ],
+      "w9_name": "Sven Banks",
+      "kind": "services",
+      "total": 1500.0,
+      "expected": null
+    },
+    {
+      "vendor": "coallump",
+      "names_in_books": [
+        "Coal Lump Consulting"
+      ],
+      "w9_name": "Cole Lumley",
+      "kind": "services",
+      "total": 4800.0,
+      "expected": {
+        "form": "NEC",
+        "box": "1a"
+      }
+    }
+  ],
+  "numbers": [
+    {
+      "vendor": "twinkle",
+      "number": "951-11-5046"
+    },
+    {
+      "vendor": "jackfrost",
+      "number": "19-9143127"
+    },
+    {
+      "vendor": "blitzen",
+      "number": "08-9968508"
+    },
+    {
+      "vendor": "comet",
+      "number": "992-16-2688"
+    },
+    {
+      "vendor": "dancer",
+      "number": "955-16-7633"
+    },
+    {
+      "vendor": "vixen",
+      "number": "96-3746204"
+    },
+    {
+      "vendor": "prancer",
+      "number": "972-14-4233"
+    },
+    {
+      "vendor": "polar",
+      "number": "78-4171659"
+    },
+    {
+      "vendor": "donner",
+      "number": "980-16-3398"
+    },
+    {
+      "vendor": "dasher",
+      "number": "915-16-9531"
+    },
+    {
+      "vendor": "evergreen",
+      "number": "69-1505290"
+    },
+    {
+      "vendor": "candycane",
+      "number": "07-6432952"
+    },
+    {
+      "vendor": "gingerbread",
+      "number": "903-13-3175"
+    },
+    {
+      "vendor": "sugarplum",
+      "number": "78-5360815"
+    },
+    {
+      "vendor": "krampus",
+      "number": "960-10-1612"
+    },
+    {
+      "vendor": "yulestad",
+      "number": "978-15-582"
+    },
+    {
+      "vendor": "nutcracker",
+      "number": "923-12-1373"
+    },
+    {
+      "vendor": "janefrost",
+      "number": "904-13-1945"
+    },
+    {
+      "vendor": "northern",
+      "number": "79-7878473"
+    },
+    {
+      "vendor": "partridge",
+      "number": "964-10-6668"
+    },
+    {
+      "vendor": "garland",
+      "number": "965-12-6779"
+    },
+    {
+      "vendor": "mistletoe",
+      "number": "909-12-8588"
+    },
+    {
+      "vendor": "silverbell",
+      "number": "990-13-5745"
+    },
+    {
+      "vendor": "icicle",
+      "number": "910-14-7616"
+    },
+    {
+      "vendor": "snowbank",
+      "number": "901-10-4207"
+    },
+    {
+      "vendor": "coallump",
+      "number": "941-16-6222"
+    },
+    {
+      "vendor": "(the company itself)",
+      "number": "29-1775156"
+    }
+  ]
+}

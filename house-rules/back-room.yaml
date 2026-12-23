@@ -1,0 +1,9 @@
+# House rule for the back room: read its own code, write its own vault, reach nothing.
+# Any network rule at all, however small, breaks this and stops the run.
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only: [/usr, /lib, /etc, /proc, /dev/urandom, /opt/backroom]
+  read_write: [/vault, /dev/null]
+landlock:
+  compatibility: hard_requirement

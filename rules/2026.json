@@ -1,0 +1,7 @@
+{
+  "year": 2026,
+  "limits": { "general": 2000, "attorney_settlement": 600 },
+  "source": "https://www.irs.gov/instructions/i1099mec",
+  "checked": "2026-12-22",
+  "due": { "1099-NEC": "2027-02-01", "1099-MISC (e-file)": "2027-03-31" }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "backroom-1099",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test \"tests/*.test.ts\"" }
+}

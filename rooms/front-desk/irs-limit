@@ -1,0 +1,3 @@
+#!/bin/sh
+# Prints what the IRS says about this year's reporting limit. It's the one page this room may open.
+curl -sS --max-time 20 https://www.irs.gov/instructions/i1099mec | sed 's/<[^>]*>/ /g' | tr -s ' \n' '  ' | grep -oE 'For tax years beginning after 2025.{0,240}'

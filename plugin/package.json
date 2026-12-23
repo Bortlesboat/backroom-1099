@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-backroom-1099",
+  "version": "0.1.0",
+  "description": "Three tools that let an OpenClaw agent do 1099s without ever seeing a taxpayer number.",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": { "typebox": "1.4.3" },
+  "peerDependencies": { "openclaw": ">=2026.12.17" },
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "compat": { "pluginApi": ">=2026.12.17", "minGatewayVersion": "2026.12.17" },
+    "build": { "openclawVersion": "2026.12.17", "pluginSdkVersion": "2026.12.17" }
+  }
+}

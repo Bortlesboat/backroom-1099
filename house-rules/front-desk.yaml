@@ -1,0 +1,24 @@
+# House rule for the front desk: the MOST it may ever do.
+# Before every private step, openshell-prover checks the room's live policy against this file.
+# To loosen a room you have to change this file by hand. The agent can't reach it.
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only: [/usr, /lib, /etc, /proc, /dev/urandom, /var/log]
+  read_write: [/sandbox, /tmp, /dev/null]
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  irs_limit_page:
+    name: irs_limit_page
+    endpoints:
+      - host: www.irs.gov
+        port: 443
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: /instructions/i1099mec
+    binaries:
+      - path: /usr/bin/curl

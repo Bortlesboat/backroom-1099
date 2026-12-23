@@ -1,0 +1,7 @@
+node_modules/
+dev/
+__pycache__/
+*.jsonl
+# Real W-9s, ledgers and finished files belong in ~/BackRoom, never in here.
+/BackRoom/
+/BackRoom-demo/

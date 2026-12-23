@@ -1,0 +1,11 @@
+# What the room with the Social Security numbers may do.
+# There is no network_policies section on purpose. No rule means no way out.
+version: 1
+
+filesystem_policy:
+  include_workdir: false
+  read_only: [/usr, /lib, /etc, /proc, /dev/urandom, /opt/backroom]
+  read_write: [/vault, /dev/null]
+
+landlock:
+  compatibility: hard_requirement
